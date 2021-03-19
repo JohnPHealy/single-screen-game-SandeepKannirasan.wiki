@@ -18,7 +18,8 @@ Some platforms are moving platforms.
 
 **Credits: Icedman and Rich_Uncle_Bloodmoney**
 
-The Game: The main aim of the game is to shoot the boss (Enemy Target) and gain points. The intern will have 4 lives (Document overload) which are shot by the boss. The documents cannot be destroyed but the player can escape them and reach the target (Exit door).
+The Game: Start screen will have the keys to use and play button. Clicking on the main button will land you in the game screen
+The main aim of the game is to shoot the boss (Enemy Target) and gain points. The intern will have 4 lives (Document overload) which are shot by the boss. The documents cannot be destroyed but the player can escape them and reach the target (Exit door).
 
 ## Keys and functions:
 
